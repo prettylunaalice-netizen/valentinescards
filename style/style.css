@@ -1,0 +1,69 @@
+/*=====BODY BACKGROUND=====*/
+body{
+    margin:0;
+    font-family:'Segoe UI',sans-serif;
+    background: linear-gradient( 135deg,£f8b4d9,£d8b4f8);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: rgba(255, 0, 0, 0.79);
+}
+/*======PAGE STRUCTURE======*/
+.page{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    display: none;
+    justify-content: center;
+    align-items: center;
+
+}
+.page.active{
+    display: flex;
+    animation: fade in 0.8s ease-in-out;
+}
+/*=====CARD STYLE=====*/
+.card{
+    background: rgba(255, 255, 255, 0.078);
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 10px 30px rgba(169, 6, 96, 0.15);
+    max: width 400px;
+}
+/*=====MAILBOX=====*/
+.mailbox{
+    font-size: 60px;
+    animation: bounce 1s infinite;
+}
+/*=====BUTTONS ======*/
+button,.song-btn{
+    margin-top: 20px;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(45deg,£e75480,£a678de);
+    color: rgb(216, 15, 15);
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    transition: 0.3s;s
+}
+button:hover, .song-btn:hover{
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+/*=====GOLD ACCENT=====*/
+h1{color:£b48a2c ;
+}
+/*=====ANIMATIONS======*/
+@keyframes fadein{
+    from{opacity: 0;}
+    to{opacity: 1;}
+}
+@keyframes bounce{
+    0%,100%{transform: translateY(0);}
+    50%{ transform: translateY(-10px);}
+}
